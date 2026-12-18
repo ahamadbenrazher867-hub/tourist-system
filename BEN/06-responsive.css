@@ -1,0 +1,48 @@
+@media print{
+  .navbar,.admin-sidebar,.footer,.no-print,.btn,.map-toolbar{display:none!important}
+  body{padding:0;background:#fff}
+  .admin-main{padding:0;background:#fff}
+  .table-wrap{box-shadow:none;border:1px solid #ccc}
+  .stat-grid{display:grid!important;grid-template-columns:repeat(4,1fr)!important}
+  .print-header{display:block!important;margin-bottom:1rem;padding-bottom:.5rem;border-bottom:2px solid #000}
+  .print-header h1{font-size:16pt;margin:0}
+  .print-header p{font-size:10pt;color:#555;margin:.15rem 0 0}
+}
+.print-header{display:none}
+@media(max-width:900px){
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .admin-shell{flex-direction:column}
+  .admin-sidebar{width:100%;display:flex;overflow-x:auto;padding:.5rem 0}
+  .admin-sidebar h3{display:none}
+  .admin-sidebar a{white-space:nowrap;padding:.5rem .9rem;border-left:none!important;
+    border-bottom:3px solid transparent}
+  .admin-sidebar a.active{border-bottom-color:var(--tropical)}
+}
+@media(max-width:768px){
+  :root{--navh:58px}
+  body{padding-top:var(--navh)}
+  .nav-toggle{display:block}
+  .nav-menu{position:fixed;top:var(--navh);left:0;right:0;flex-direction:column;align-items:stretch;
+    background:#fff;box-shadow:var(--sh-md);padding:.75rem;gap:.15rem;
+    transform:translateY(-12px);opacity:0;pointer-events:none;transition:all .2s;
+    max-height:calc(100vh - var(--navh));overflow-y:auto}
+  .nav-menu.open{transform:translateY(0);opacity:1;pointer-events:auto}
+  .nav-menu a{padding:.7rem .9rem;font-size:.9rem}
+  .nav-actions{display:none}
+  .nav-menu .mobile-actions{display:flex;flex-direction:column;gap:.5rem;margin-top:.75rem;
+    padding-top:.75rem;border-top:1px solid var(--g100)}
+  .hero h1{font-size:1.7rem}
+  .hero{min-height:60vh}
+  .hero-stats{gap:1rem}
+  .section{padding:1.75rem 0}
+  .grid-2,.grid-3,.grid-4{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .map-container{height:400px}
+  .map-toolbar .form-group{flex:1 1 100%}
+  #toastZone{left:.5rem;right:.5rem}
+}
+@media(max-width:400px){
+  .container{padding:0 .75rem}
+  .hero h1{font-size:1.4rem}
+  h1{font-size:1.6rem} h2{font-size:1.3rem}
+}
